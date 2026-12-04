@@ -60,3 +60,4 @@ Aplicación full-stack con **Angular 17** y **Node.js / Express / MySQL** (`agen
    ```
 3. Abrir `http://localhost:4200/cliente` (o iniciar sesión desde `/login`).
 4. Probar la pestaña **Registros** (buscador, filtro, ordenamiento por columnas, editar y eliminar) y la pestaña **Nuevo registro** (validaciones de campos vacíos/correo inválido y guardado directo en la tabla).
+Rama de entrega: feature/tabla-formulario
